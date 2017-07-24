@@ -1,0 +1,5 @@
+Welcome to the Statnet Workshops wiki!
+
+Our workshops provide hands-on training in social network analysis with R and statnet. We teach these workshops at least once each year at one of the INSNA related conferences -- Sunbelt, North American Social Networks, and European Union Social Networks meetings.  
+
+On this wiki, we post all of our current training workshop materials. Please check this site periodically for updates and announcements. If you have additional questions, please email us at statnet_help at u.washington.edu.
