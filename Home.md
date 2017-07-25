@@ -1,4 +1,4 @@
-Welcome to the Statnet Workshops wiki!
+**Welcome to the Statnet Workshops wiki!**
 
 Our workshops provide hands-on training in social network analysis with R and statnet. We teach these workshops at least once each year at one of the INSNA related conferences -- Sunbelt, North American Social Networks, and European Union Social Networks meetings.  
 
@@ -6,6 +6,6 @@ On this wiki, we post all of our current training workshop materials. Please che
 
 ***
 
-** Current Workshop Tutorials **
+*Current Workshop Tutorials*
 
 [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)
