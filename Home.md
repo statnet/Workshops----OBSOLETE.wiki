@@ -9,6 +9,7 @@ On this wiki, we post all of our current training workshop materials. Please che
 *Current Workshop Tutorials*
 
 [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)
+[ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)
 
 [tergm tutorial](https://statnet.github.io/Workshops/tergm_tutorial.html)
 
