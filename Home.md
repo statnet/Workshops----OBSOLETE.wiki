@@ -9,3 +9,7 @@ On this wiki, we post all of our current training workshop materials. Please che
 *Current Workshop Tutorials*
 
 [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)
+
+[tergm tutorial](https://statnet.github.io/Workshops/tergm_tutorial.html)
+
+[ergm.go tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)
