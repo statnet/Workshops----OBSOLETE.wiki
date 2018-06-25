@@ -9,9 +9,9 @@ On this wiki, we post all of our current training workshop materials. Please che
 *Current Workshop Tutorials*
 
 Introduction to SNA in R<br>
-[Intro tutorial pdf](https://statnet.gitnub.io/Workshops/Intro_Jasny/IntroToSNAinR.pdf)<br>
-[Intro tutorial R commands](https://statnet.gitnub.io/Workshops/Intro_Jasny/IntroToSNAinR.R)<br>
-[Intro datasets .RData](https://statnet.gitnub.io/Workshops/Intro_Jasny/IntroToSNAinR.Rdata)<br>
+[Intro tutorial pdf](https://statnet.gitnub.io/Workshops/IntroToSNAinR.pdf)<br>
+[Intro tutorial R commands](https://statnet.gitnub.io/Workshops/IntroToSNAinR.R)<br>
+[Intro datasets .RData](https://statnet.gitnub.io/Workshops/IntroToSNAinR.Rdata)<br>
 
 ERGM<br>
 [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>
