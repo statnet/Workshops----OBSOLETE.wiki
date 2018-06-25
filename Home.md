@@ -9,18 +9,18 @@ On this wiki, we post all of our current training workshop materials. Please che
 *Current Workshop Tutorials*
 
 Introduction to SNA in R<br>
-[Intro tutorial pdf](https://statnet.github.io/Workshops/IntroToSNAinR.pdf)<br>
-[Intro tutorial R commands](https://statnet.github.io/Workshops/introToSNAinR.R)<br>
-[Intro datasets .RData](https://statnet.github.io/Workshops/introToSNAinR.Rdata)<br>
+* [Intro tutorial pdf](https://statnet.github.io/Workshops/IntroToSNAinR.pdf)<br>
+* [Intro tutorial R commands](https://statnet.github.io/Workshops/introToSNAinR.R)<br>
+* [Intro datasets .RData](https://statnet.github.io/Workshops/introToSNAinR.Rdata)<br>
 
 ERGM<br>
-[ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>
-[ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)
+* [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>
+* [ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)
 
 TERGM<br>
-[tergm tutorial](https://statnet.github.io/Workshops/tergm_tutorial.html)<br>
-[tergm tutorial R commands](https://statnet.github.io/Workshops/tergm_tutorial.R)
+* [tergm tutorial](https://statnet.github.io/Workshops/tergm_tutorial.html)<br>
+* [tergm tutorial R commands](https://statnet.github.io/Workshops/tergm_tutorial.R)
 
 ERGMs for egocentrically sampled network data<br>
-[ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)<br>
-[ergm.ego tutorial R commands](https://statnet.github.io/Workshops/ergm.ego_tutorial.R)
+* [ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)<br>
+* [ergm.ego tutorial R commands](https://statnet.github.io/Workshops/ergm.ego_tutorial.R)
