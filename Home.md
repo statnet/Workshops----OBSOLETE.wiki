@@ -10,8 +10,8 @@ On this wiki, we post all of our current training workshop materials. Please che
 
 Introduction to SNA in R<br>
 [Intro tutorial pdf](https://statnet.github.io/Workshops/IntroToSNAinR.pdf)<br>
-[Intro tutorial R commands](https://statnet.github.io/Workshops/IntroToSNAinR.R)<br>
-[Intro datasets .RData](https://statnet.github.io/Workshops/IntroToSNAinR.Rdata)<br>
+[Intro tutorial R commands](https://statnet.github.io/Workshops/introToSNAinR.R)<br>
+[Intro datasets .RData](https://statnet.github.io/Workshops/introToSNAinR.Rdata)<br>
 
 ERGM<br>
 [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>
