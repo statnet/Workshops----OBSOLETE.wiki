@@ -15,6 +15,7 @@ Introduction to SNA in R<br>
 
 statnetWeb<br>
 * [statnetWeb tutorial pdf](https://statnet.github.io/Workshops/statnetWeb.pdf)<br>
+
 ERGM<br>
 * [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>
 * [ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)
