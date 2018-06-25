@@ -21,6 +21,6 @@ TERGM<br>
 [tergm tutorial](https://statnet.github.io/Workshops/tergm_tutorial.html)<br>
 [tergm tutorial R commands](https://statnet.github.io/Workshops/tergm_tutorial.R)
 
-ERGMs for egocentrically sampled network data
+ERGMs for egocentrically sampled network data<br>
 [ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)<br>
 [ergm.ego tutorial R commands](https://statnet.github.io/Workshops/ergm.ego_tutorial.R)
