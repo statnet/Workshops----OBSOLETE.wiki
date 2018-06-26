@@ -31,3 +31,6 @@ Relational Event Models with relevent<br>
 ERGMs for egocentrically sampled network data<br>
 * [ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)<br>
 * [ergm.ego tutorial R commands](https://statnet.github.io/Workshops/ergm.ego_tutorial.R)
+
+Ndtv / Network Dynamics
+* [ndtv dynamic network tools tutorial](https://statnet.github.io/Workshops/ndtv_tutorial.html)
