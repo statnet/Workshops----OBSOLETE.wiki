@@ -11,7 +11,10 @@ On this wiki, we post all of our current training workshop materials. Please che
 Introduction to SNA in R<br>
 * [Intro tutorial pdf](https://statnet.github.io/Workshops/IntroToSNAinR.pdf)<br>
 * [Intro tutorial R commands](https://statnet.github.io/Workshops/introToSNAinR.R)<br>
-* [Intro datasets .RData](https://statnet.github.io/Workshops/introToSNAinR.Rdata)<br>
+* [Intro datasets (all in `.RData` format)](https://statnet.github.io/Workshops/introToSNAinR.Rdata)
+    * [`edgeList.csv`](https://statnet.github.io/Workshops/sna/edgeList.csv)
+    * [`relationalData.csv`](https://statnet.github.io/Workshops/sna/relationalData.csv)
+    * [`vertexAttributes.csv`](https://statnet.github.io/Workshops/sna/vertexAttributes.csv)
 
 statnetWeb<br>
 * [statnetWeb tutorial pdf](https://statnet.github.io/Workshops/statnetWeb.pdf)<br>
