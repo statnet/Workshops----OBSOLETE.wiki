@@ -28,6 +28,11 @@ Relational Event Models with relevent<br>
 * [relevent tutorial](https://statnet.github.io/Workshops/statnet_sunbelt2018_relevent.pdf)<br>
 * [relevent tutorial data file](https://statnet.github.io/Workshops/relevent_sunbelt_2018.Rdata)
 
+Valued Tie Network Modeling with statnet<br>
+* [valued tie tutorial pdf](https://statnet.github.io/Workshops/Valued/Valued.pdf)<br>
+* [valued tie mutual tie figure pdf](https://statnet.github.io/Workshops/mutualties.pdf)<br>
+* [valued tie tutorial R commands](https://statnet.github.io/Workshops/Valued/Valued.R)<br>
+
 ERGMs for egocentrically sampled network data<br>
 * [ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)<br>
 * [ergm.ego tutorial R commands](https://statnet.github.io/Workshops/ergm.ego_tutorial.R)
