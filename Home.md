@@ -28,9 +28,9 @@ TERGM<br>
 * [tergm tutorial R commands](https://statnet.github.io/Workshops/tergm_tutorial.R)
 
 Relational Event Models with relevent<br>
-* [relevent tutorial](https://statnet.github.io/Workshops/nasn2018_relevent.pdf)<br>
-* [relevent tutorial data file](https://statnet.github.io/Workshops/relevent_nasn_2018.Rdata)<br>
-* [relevent introductory slides](https://statnet.github.io/Workshops/nasn_rem_intro.pdf)
+* [relevent tutorial](https://statnet.github.io/Workshops/relevent/nasn2018_relevent.pdf)<br>
+* [relevent tutorial data file](https://statnet.github.io/Workshops/relevent/relevent_nasn_2018.Rdata)<br>
+* [relevent introductory slides](https://statnet.github.io/Workshops/relevent/nasn_rem_intro.pdf)
 
 Valued Tie Network Modeling with statnet<br>
 * [valued tie tutorial pdf](https://statnet.github.io/Workshops/Valued/Valued.pdf)<br>
