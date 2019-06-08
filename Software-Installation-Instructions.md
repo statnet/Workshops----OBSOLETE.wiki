@@ -20,7 +20,7 @@ All statnet packages are downloaded/installed through the `R` interface, so you'
 
 There are two basic approaches to installing the `statnet` software:
 
-1. Via the `statnet` R meta-package: This provides a simple one-step approach to installing the core packages in the statnet suite, and their dependencies. It is a convenient approach, especially for beginners.
+1. Install the `statnet` R meta-package: This provides a simple one-step approach to installing the core packages in the statnet suite, and their dependencies. It is a convenient approach, especially for beginners.
 2. Install the individual packages directly, which will automatically install their dependencies. This is useful if you know you only need one package, and necessary for the packages not loaded by statnet.
 
 You should pick the approach best suited to your needs.
