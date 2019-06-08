@@ -4,6 +4,7 @@ Our workshops provide hands-on training in social network analysis with R and st
 
 On this wiki, we post all of our current training workshop materials. Please check this site periodically for updates and announcements. If you have additional questions, please email us at statnet_help at u.washington.edu.
 
+_Software Installation Instructions_ are on the right ->
 ***
 
 *Current Workshop Tutorials*
