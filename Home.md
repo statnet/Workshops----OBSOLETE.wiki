@@ -34,8 +34,8 @@ Relational Event Models with relevent<br>
 * [relevent introductory slides](https://statnet.github.io/Workshops/nasn_rem_intro.pdf)
 
 Valued Tie Network Modeling with statnet<br>
-* [valued tie tutorial pdf](https://statnet.github.io/Workshops/Valued/Valued.pdf)<br>
-* [valued tie tutorial R commands](https://statnet.github.io/Workshops/Valued/Valued.R)<br>
+* [valued tie tutorial](https://statnet.github.io/Workshops/valued.html)<br>
+* [valued tie tutorial R commands](https://statnet.github.io/Workshops/valued.R)<br>
 
 ERGMs for egocentrically sampled network data<br>
 * [ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)<br>
