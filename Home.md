@@ -43,3 +43,7 @@ ERGMs for egocentrically sampled network data<br>
 
 Ndtv / Network Dynamics
 * [ndtv dynamic network tools tutorial](https://statnet.github.io/Workshops/ndtv_workshop.html)
+
+Extending ERGM Functionality within statnet: Building Custom User Terms (aka "ergm.userterms")
+* [ergm.userterms pptx](https://statnet.github.io/Workshops/ergm.userterms_tutorial.pptx)
+* [ergm.userterms pdf](https://statnet.github.io/Workshops/ergm.userterms_tutorial.pdf)
