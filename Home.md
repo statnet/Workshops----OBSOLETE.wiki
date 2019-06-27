@@ -1,3 +1,7 @@
+![](https://user-images.githubusercontent.com/15852734/60278481-635bb300-98b4-11e9-942f-9481624ba97d.png) 
+<img align="right" src="https://user-images.githubusercontent.com/15852734/60215636-ea5d4c80-981c-11e9-8179-b0953099c2af.jpg">
+>_Software tools for the analysis, simulation and visualization of network data._ 
+
 **Welcome to the Statnet Workshops wiki!**
 
 Our workshops provide hands-on training in social network analysis with R and statnet. We teach these workshops at least once each year at one of the INSNA related conferences -- Sunbelt, North American Social Networks, and European Union Social Networks meetings.  
