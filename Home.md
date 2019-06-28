@@ -1,3 +1,18 @@
+![](https://user-images.githubusercontent.com/15852734/60278481-635bb300-98b4-11e9-942f-9481624ba97d.png) 
+<img align="right" src="https://user-images.githubusercontent.com/15852734/60358745-d552fb80-998b-11e9-8023-aa491bcb3944.png">
+>_Software tools for the analysis, simulation and visualization of network data._ 
+
+**Welcome to the Statnet Workshops wiki!**
+
+Our workshops provide hands-on training in social network analysis with R and statnet. We teach these workshops at least once each year at one of the INSNA related conferences -- Sunbelt, North American Social Networks, and European Union Social Networks meetings.  
+
+On this wiki, we post all of our current training workshop materials. Please check this site periodically for updates and announcements. If you have additional questions, please email us at statnet_help at u.washington.edu.
+
+[_Software Installation Instructions_](1.-Software-Installation-Instructions) are on the right ->
+***
+
+*Current Workshop Tutorials*
+
 | Workshop                                                                                       | Link to Tutorial                                                                                                    | R commands                                                                                                               | Downloads                                                                                             |
 |------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Introduction to SNA in R**                                                                     | [Intro tutorial pdf](https://statnet.github.io/Workshops/IntroToSNAinR.pdf)                                       | [Intro tutorial R commands](https://statnet.github.io/Workshops/introToSNAinR.R)                                       |  [Intro datasets (all in `.RData` format)](https://statnet.github.io/Workshops/introToSNAinR.Rdata) |
