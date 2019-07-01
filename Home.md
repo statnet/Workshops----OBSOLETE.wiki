@@ -12,6 +12,8 @@ On this wiki, we post all of our current training workshop materials. Please che
 ***
 
 *Current Workshop Tutorials*
+
+
 | Workshop | Link to Tutorial | Downloads |
 |--------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
 | Introduction to SNA in R | * [Intro tutorial pdf](https://statnet.github.io/Workshops/IntroToSNAinR.pdf) | * [Intro tutorial R commands](https://statnet.github.io/Workshops/introToSNAinR.R) |
