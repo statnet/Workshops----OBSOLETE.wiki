@@ -1,5 +1,5 @@
-![](https://user-images.githubusercontent.com/15852734/60278481-635bb300-98b4-11e9-942f-9481624ba97d.png) 
-<img align="right" src="https://user-images.githubusercontent.com/15852734/60358745-d552fb80-998b-11e9-8023-aa491bcb3944.png">
+![](https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/statnetLogoSmall.png) 
+<img align="right" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/linkSmall.png">
 >_Software tools for the analysis, simulation and visualization of network data._ 
 ***
 ### Welcome to the Statnet Workshops wiki!
