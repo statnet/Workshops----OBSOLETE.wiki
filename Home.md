@@ -1,7 +1,7 @@
-![](https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/pics/statnetLogoSmall.png) 
+<!--[](https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/pics/statnetLogoSmall.png) 
 <img align="right" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/pics/linkSmall.png">
 >_Software tools for the analysis, simulation and visualization of network data._ 
-***
+***-->
 ### Welcome to the Statnet Workshops wiki!
 
 Our workshops provide hands-on training in social network analysis with R and statnet. We teach these workshops at least once each year at one of the INSNA related conferences -- Sunbelt, North American Social Networks, and European Union Social Networks meetings.  
