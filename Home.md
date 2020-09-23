@@ -43,7 +43,7 @@ Relational Event Models with relevent<br>
 * [relevent tutorial data file](https://statnet.github.io/Workshops/relevent_tutorial_files/relevent_sunbelt_2019.Rdata)<br>
 * [relevent introductory slides](https://statnet.github.io/Workshops/relevent_tutorial_files/sunbelt_2019_rem_intro.pdf)
 
-Valued Tie Network Modeling with statnet<br>
+Modeling Valued Networks with statnet<br>
 * [valued tie tutorial](https://statnet.github.io/Workshops/valued.html)<br>
 * [valued tie tutorial R commands](https://statnet.github.io/Workshops/valued.R)<br>
 
