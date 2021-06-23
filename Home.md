@@ -5,7 +5,7 @@
 ### Welcome to the Statnet Workshops wiki!
 
 ***
-NOTE:  Statnet is in the process of revamping our website.  During this period, our `statnet.org` domain will point here, to the page containing our Workshop materials.  If there is something from the old statnet website that you need, please [email us](mailto::statnet_help@u.washington.edu), and we'll see if it can be made available.  Thanks for your patience!
+NOTE:  Statnet has migraged our website and workshops to GitHub from the old SVN.  If there is something from the old statnet website that you need, please [email us](mailto::contact@statnet.org), and we'll see if it can be made available.  Thanks for your patience!
 
 ***
 
