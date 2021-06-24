@@ -2,10 +2,10 @@
 <img align="right" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/pics/linkSmall.png">
 >_Software tools for the analysis, simulation and visualization of network data._ 
 ***-->
-### Welcome to the Statnet Workshops wiki!
+### Welcome to the Statnet Project Workshops wiki!
 
 ***
-NOTE:  Statnet has migrated our website and workshops to GitHub from the old SVN.  If there is something from the old statnet website that you need, please [email us](mailto::contact@statnet.org), and we'll see if it can be made available.  Thanks for your patience!
+NOTE:  The statnet project has migrated our website and workshops to GitHub from the old SVN.  If there is something from the old statnet website that you need, please [email us](mailto::contact@statnet.org), and we'll see if it can be made available.  Thanks for your patience!
 
 ***
 
