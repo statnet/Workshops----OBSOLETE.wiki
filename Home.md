@@ -31,12 +31,19 @@ statnetWeb<br>
 * [statnetWeb tutorial pdf](https://statnet.github.io/Workshops/statnetWeb.pdf)<br>
 
 ERGM<br>
-* [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>
-* [ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)
+* *Currently being updated, will be posted soon!*
+<!--* [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>-->
+<!--* [ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)-->
 
 TERGM<br>
-* [tergm tutorial](https://statnet.github.io/Workshops/tergm_tutorial.html)<br>
-* [tergm tutorial R commands](https://statnet.github.io/Workshops/tergm_tutorial.R)
+* *Currently being updated, will be posted soon!*
+<!--* [tergm tutorial](https://statnet.github.io/Workshops/tergm_tutorial.html)<br>-->
+<!--* [tergm tutorial R commands](https://statnet.github.io/Workshops/tergm_tutorial.R)-->
+
+ERGMs for egocentrically sampled network data<br>
+* *Currently being updated, will be posted soon!*
+<!--* [ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)<br>-->
+<!--* [ergm.ego tutorial R commands](https://statnet.github.io/Workshops/ergm.ego_tutorial.R)-->
 
 Relational Event Models with relevent<br>
 * [relevent tutorial](https://statnet.github.io/Workshops/relevent_tutorial_files/statnet_sunbelt2019_relevent.pdf)<br>
@@ -46,10 +53,6 @@ Relational Event Models with relevent<br>
 Modeling Valued Networks with statnet<br>
 * [valued tie tutorial](https://statnet.github.io/Workshops/valued.html)<br>
 * [valued tie tutorial R commands](https://statnet.github.io/Workshops/valued.R)<br>
-
-ERGMs for egocentrically sampled network data<br>
-* [ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego_tutorial.html)<br>
-* [ergm.ego tutorial R commands](https://statnet.github.io/Workshops/ergm.ego_tutorial.R)
 
 Ndtv / Network Dynamics
 * [ndtv dynamic network tools tutorial](https://statnet.github.io/Workshops/ndtv_workshop.html)
