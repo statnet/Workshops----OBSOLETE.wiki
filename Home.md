@@ -35,8 +35,8 @@ statnetWeb<br>
 
 ERGM<br>
 <!--** *Currently being updated, will be posted soon!*-->
-[ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>
-[ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)
+* [ergm tutorial](https://statnet.github.io/Workshops/ergm_tutorial.html)<br>
+* [ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)
 
 TERGM<br>
 * *Currently being updated, will be posted soon!*
