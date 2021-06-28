@@ -46,7 +46,7 @@ TERGM<br>
 ERGMs for egocentrically sampled network data<br>
 <!--* *Currently being updated, will be posted soon!*-->
 * [ergm.ego tutorial](https://statnet.github.io/Workshops/ergm.ego/ergm.ego_tutorial.html)<br>
-* [ergm.ego tutorial R commands](http://statnet.org/Workshops/ergm.ego/ergm.ego_tutorial.R)
+* [ergm.ego tutorial R commands](http://statnet.org/Workshops/ergm.ego_tutorial.R)
 
 Relational Event Models with relevent<br>
 * [relevent tutorial](https://statnet.github.io/Workshops/relevent_tutorial_files/statnet_sunbelt2019_relevent.pdf)<br>
