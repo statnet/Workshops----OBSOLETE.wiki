@@ -39,9 +39,9 @@ ERGM<br>
 * [ergm tutorial R commands](https://statnet.github.io/Workshops/ergm_tutorial.R)
 
 TERGM<br>
-* *Currently being updated, will be posted soon!*
-<!--* [tergm tutorial](https://statnet.github.io/Workshops/tergm_tutorial.html)<br>-->
-<!--* [tergm tutorial R commands](https://statnet.github.io/Workshops/tergm_tutorial.R)-->
+<!--* *Currently being updated, will be posted soon!*-->
+* [tergm tutorial](https://statnet.github.io/Workshops/tergm/tergm_tutorial.html)<br>
+* [tergm tutorial R commands](https://statnet.github.io/Workshops/tergm/tergm_tutorial.R)
 
 ERGMs for egocentrically sampled network data<br>
 <!--* *Currently being updated, will be posted soon!*-->
