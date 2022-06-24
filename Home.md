@@ -50,9 +50,9 @@ ERGMs for egocentrically sampled network data<br>
 * [ergm.ego tutorial R commands](http://statnet.org/Workshops/ergm.ego/ergm.ego_tutorial.R)
 
 Relational Event Models with relevent<br>
-* [relevent tutorial](https://statnet.github.io/Workshops/relevent_tutorial_files/statnet_sunbelt2019_relevent.pdf)<br>
-* [relevent tutorial data file](https://statnet.github.io/Workshops/relevent_tutorial_files/relevent_sunbelt_2019.Rdata)<br>
-* [relevent introductory slides](https://statnet.github.io/Workshops/relevent_tutorial_files/sunbelt_2019_rem_intro.pdf)
+* [relevent tutorial](https://statnet.github.io/Workshops/relevent_tutorial_files/relevent_tutorial.html)<br>
+* [relevent tutorial data file](https://statnet.github.io/Workshops/relevent_tutorial_files/relevent_workshop.Rdata)<br>
+* [relevent introductory slides](https://statnet.github.io/Workshops/relevent_tutorial_files/sunbelt_2022_rem_intro.pdf)
 
 Modeling Valued Networks with statnet<br>
 * [valued tie tutorial](https://statnet.github.io/Workshops/valued.html)<br>
