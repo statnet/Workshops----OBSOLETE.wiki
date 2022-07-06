@@ -14,15 +14,15 @@ All statnet packages are downloaded/installed through the `R` interface, so you'
 
 <!--From the `R` command line:-->
 
-<!--> `>  install.packages("statnet")`-->
+<!-- `> install.packages("statnet")`-->
 
 <!--This will download from CRAN and install in your RLibrary the key packages needed for cross-sectional and temporal network analysis: `ergm` and `tergm` and their dependencies.  If you want to find out where the RLibrary folder is on your system, type:-->
 
-<!--> `>  .libPaths()`-->
+<!-- `>  .libPaths()`-->
 
 <!--You will then need to:-->
 
-<!--> `> library(statnet)`-->
+<!-- `> library(statnet)`-->
 
 <!--to use the packages in `R`.-->
 
